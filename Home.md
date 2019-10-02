@@ -3,6 +3,7 @@ Stamina譜面の情報を一覧化して閲覧したい欲求をかなえるた�
 
 # 構成
 
+
 # 動作環境
 * プラットフォーム
   * Heroku
@@ -23,3 +24,12 @@ Stamina譜面の情報を一覧化して閲覧したい欲求をかなえるた�
   * JavaScript
 * バージョン管理
   * git
+* CI
+  * TravisCI.org (!= TravisCI.com)
+    * Lintの実行
+
+# デプロイ手順
+GitHubのリポジトリにPushすれば自動でデプロイされる。
+
+# DB更新手順
+（工事中）
