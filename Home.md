@@ -33,11 +33,18 @@ GitHubのリポジトリにPushすれば自動でデプロイされる。
 
 # DB更新手順
 （工事中）
-ローカルでpgコマンド実行してDBに直接接続してSQL流し込む…？
-ローカルではpgAdmin4使ってSQL実行してたような。
+* ローカルでpgコマンド実行してDBに直接接続してSQL流し込む…？
+* ローカルではpgAdmin4使ってSQL実行してたような。
+* データを流し込むのに使ったSQLが行方不明。
 
 # DB設計
 設計書、特になし
 
 # WebAPI設計
 設計書、特になし（昔swaggerで書いたような気がする…）
+
+# アクセス
+* Root
+  * https://stamina-groove.herokuapp.com/
+* 楽曲一覧取得
+  * https://stamina-groove.herokuapp.com/api/v1/songs
