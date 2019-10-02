@@ -1,0 +1,25 @@
+# 目的
+Stamina譜面の情報を一覧化して閲覧したい欲求をかなえるためのサービス。
+
+# 構成
+
+# 動作環境
+* プラットフォーム
+  * Heroku
+* ランタイム
+  * Node.js 
+    * Version:Heroku Default(※2019/10/02 10.15.3)
+* DB
+  * Heroku Postgres
+    * Version: Heroku Default(※2019/10/02 11)
+* フレームワーク
+  * express
+* ライブラリ
+  * pg
+  * sequelize
+
+# 開発環境
+* 使用言語
+  * JavaScript
+* バージョン管理
+  * git
